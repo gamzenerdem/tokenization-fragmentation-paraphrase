@@ -1,0 +1,7 @@
+model,language,tn,fp,fn,tp,invalid
+qwen,en,10,3,1,6,0
+qwen,bn,9,4,2,5,0
+qwen,tr,11,2,1,6,0
+aya,en,12,1,0,7,0
+aya,bn,3,10,0,7,0
+aya,tr,11,2,0,7,0

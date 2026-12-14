@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "load_in_4bit": true,
+  "do_sample": false,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 5,
+  "batch_size": 16,
+  "prompt_language": "en",
+  "prompt_template": "You are a paraphrase identification system.\n\nDetermine whether Sentence 1 and Sentence 2 have the same meaning.\n\nSentence 1: {sentence1}\nSentence 2: {sentence2}\n\nReturn only:\n1 = Paraphrase\n0 = Not paraphrase",
+  "chat_template_applied": true,
+  "transformers": "5.24.1",
+  "torch": "2.14.1+cu130",
+  "gpu": "Tesla T4",
+  "python": "3.13.16",
+  "run_date": "2026-11-29",
+  "smoke_test": true
+}

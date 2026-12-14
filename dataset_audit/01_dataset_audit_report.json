@@ -1,0 +1,42 @@
+{
+  "file_path": "/content/drive/MyDrive/UTK Journey /Fall 2026/COSC 524/Cross-lingual adversarial paraphrase /PAWS_X_translation_progress.csv",
+  "row_count": 5000,
+  "column_count": 8,
+  "expected_row_count": 5000,
+  "row_count_is_5000": true,
+  "unique_id_count": 5000,
+  "missing_id_count": 0,
+  "duplicate_id_rows": 0,
+  "missing_values_by_column": {
+    "id": 0,
+    "sentence1_en": 0,
+    "sentence2_en": 0,
+    "sentence1_bn": 0,
+    "sentence2_bn": 0,
+    "sentence1_tr": 0,
+    "sentence2_tr": 0,
+    "label": 0
+  },
+  "empty_sentence_cells": {
+    "sentence1_en": 0,
+    "sentence2_en": 0,
+    "sentence1_bn": 0,
+    "sentence2_bn": 0,
+    "sentence1_tr": 0,
+    "sentence2_tr": 0
+  },
+  "rows_with_missing_or_empty_sentences": 0,
+  "missing_label_count": 0,
+  "observed_labels": [
+    "0",
+    "1"
+  ],
+  "unexpected_labels": [],
+  "duplicate_pair_rows_by_language": {
+    "EN": 2,
+    "BN": 54,
+    "TR": 70
+  },
+  "flagged_row_count": 0,
+  "note": "Structural audit only; translation meaning and label preservation need bilingual human validation."
+}

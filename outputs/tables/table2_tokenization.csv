@@ -1,0 +1,7 @@
+Model,Language,Tokens/pair,Fertility,Chars/token,Single-token words (%),Tokens vs EN (x)
+Aya-23-8B,Bangla,254.2,7.15,0.88,11.8,5.02
+Aya-23-8B,English,51.8,1.21,4.5,89.3,1.0
+Aya-23-8B,Turkish,55.2,1.47,4.04,70.1,1.08
+Qwen2.5-7B-Instruct,Bangla,236.3,6.64,0.94,6.1,4.41
+Qwen2.5-7B-Instruct,English,54.9,1.29,4.25,85.0,1.0
+Qwen2.5-7B-Instruct,Turkish,73.1,1.95,3.04,50.5,1.36

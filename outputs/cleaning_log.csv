@@ -1,0 +1,20 @@
+id,reason,dropped
+97,duplicate TR pair with conflicting labels,True
+356,collapsed negative (TR),True
+470,collapsed negative (TR),True
+618,collapsed negative (TR),True
+1126,duplicate TR pair with conflicting labels,True
+1288,collapsed negative (BN); collapsed negative (EN); collapsed negative (TR),True
+1378,collapsed negative (BN),True
+1636,collapsed negative (TR); duplicate TR pair with conflicting labels,True
+2171,collapsed negative (TR),True
+2690,collapsed negative (BN),True
+2792,duplicate TR pair with conflicting labels,True
+3200,collapsed negative (TR),True
+3527,duplicate English pair (extra copy); label corrected to the original PAWS-X label (row kept),True
+3562,collapsed negative (BN),True
+3646,collapsed negative (BN); collapsed negative (EN); collapsed negative (TR),True
+4002,collapsed negative (BN); collapsed negative (TR),True
+4087,duplicate TR pair with conflicting labels,True
+4182,collapsed negative (BN); collapsed negative (EN); collapsed negative (TR),True
+4977,duplicate TR pair with conflicting labels,True

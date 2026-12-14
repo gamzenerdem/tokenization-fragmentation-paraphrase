@@ -1,0 +1,105 @@
+{
+  "n_rows": 5000,
+  "label_counts": {
+    "0": 2766,
+    "1": 2234
+  },
+  "flag_counts": {
+    "flag_missing_id": 0,
+    "flag_duplicate_id": 0,
+    "flag_missing_text": 0,
+    "flag_bad_label": 0,
+    "flag_bn_not_bangla": 27,
+    "flag_bn_untranslated_s1": 0,
+    "flag_bn_untranslated_s2": 0,
+    "flag_tr_untranslated_s1": 0,
+    "flag_tr_untranslated_s2": 0,
+    "flag_bn_len_outlier_s1": 8,
+    "flag_bn_len_outlier_s2": 6,
+    "flag_tr_len_outlier_s1": 26,
+    "flag_tr_len_outlier_s2": 25,
+    "flag_en_identical_pair": 4,
+    "flag_en_collapsed_negative": 3,
+    "flag_bn_identical_pair": 233,
+    "flag_bn_collapsed_negative": 7,
+    "flag_tr_identical_pair": 292,
+    "flag_tr_collapsed_negative": 10,
+    "flag_duplicate_pair": 1,
+    "flag_en_conflicting_duplicate": 2,
+    "flag_bn_conflicting_duplicate": 2,
+    "flag_tr_conflicting_duplicate": 8,
+    "flag_label_differs_from_original": 1
+  },
+  "checks": [
+    {
+      "check": "Exactly 5,000 rows",
+      "result": "PASS",
+      "detail": "5,000 rows"
+    },
+    {
+      "check": "All expected columns exist",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "No missing IDs",
+      "result": "PASS",
+      "detail": "0 missing"
+    },
+    {
+      "check": "No duplicate IDs",
+      "result": "PASS",
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "No missing/empty sentence cells",
+      "result": "PASS",
+      "detail": "0 empty"
+    },
+    {
+      "check": "Only binary labels (0/1)",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "No collapsed negatives (EN)",
+      "result": "REVIEW",
+      "detail": "3 found"
+    },
+    {
+      "check": "No collapsed negatives (BN)",
+      "result": "REVIEW",
+      "detail": "7 found"
+    },
+    {
+      "check": "No collapsed negatives (TR)",
+      "result": "REVIEW",
+      "detail": "10 found"
+    },
+    {
+      "check": "No duplicate English pairs",
+      "result": "REVIEW",
+      "detail": "1 extra copies"
+    },
+    {
+      "check": "No conflicting-label duplicates (EN)",
+      "result": "REVIEW",
+      "detail": "2 rows"
+    },
+    {
+      "check": "No conflicting-label duplicates (BN)",
+      "result": "REVIEW",
+      "detail": "2 rows"
+    },
+    {
+      "check": "No conflicting-label duplicates (TR)",
+      "result": "REVIEW",
+      "detail": "8 rows"
+    },
+    {
+      "check": "Labels match original PAWS-X",
+      "result": "REVIEW",
+      "detail": "1 differ"
+    }
+  ]
+}

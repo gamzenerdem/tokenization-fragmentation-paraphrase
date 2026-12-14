@@ -1,0 +1,10 @@
+family,comparison,acc_a,acc_b,a_only_correct,b_only_correct,chi2,p,n,p_holm
+model,qwen vs aya (en),0.8,0.95,0,3,1.3333333333333333,0.24821307898992026,20,1.0
+model,qwen vs aya (bn),0.7,0.5,6,2,1.125,0.2888443663464818,20,1.0
+model,qwen vs aya (tr),0.85,0.9,1,2,0.0,1.0,20,1.0
+language,en vs bn (qwen),0.8,0.7,5,3,0.125,0.7236736098317629,20,1.0
+language,en vs tr (qwen),0.8,0.85,2,3,0.0,1.0,20,1.0
+language,bn vs tr (qwen),0.7,0.85,1,4,0.8,0.37109336952269756,20,1.0
+language,en vs bn (aya),0.95,0.5,9,0,7.111111111111111,0.007660761135179461,20,0.06894685021661515
+language,en vs tr (aya),0.95,0.9,1,0,0.0,1.0,20,1.0
+language,bn vs tr (aya),0.5,0.9,0,8,6.125,0.01332832878081758,20,0.10662663024654064
